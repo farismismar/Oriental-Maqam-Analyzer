@@ -28,6 +28,8 @@ On iOS, use Sideloadly to install the `.ipa` file.
 
 On an Android device, install the `.apk` file.
 
+**Note:** This version 6.7 is the last free version and is provided as is.  No future versions will be uploaded here.
+
 ## Support
 If you like the work, consider leaving a donation on [PayPal](https://paypal.me/FarisMismar "PayPal") to keep the code maintenance effort going.
 
